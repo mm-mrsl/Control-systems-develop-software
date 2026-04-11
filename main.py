@@ -1,4 +1,4 @@
-print ("Lab work 5")
+print ("Lab work 5 ERROR")
 print ("Hello bisect")
 print ("Изменения в ветке bisect")
 print ("Комит 1")
